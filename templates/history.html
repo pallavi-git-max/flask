@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calculation History</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 30px; }
+        ul { list-style-type: none; padding: 0; }
+        li { margin: 5px 0; padding: 5px; background: #f4f4f4; }
+    </style>
+</head>
+<body>
+    <h1>Last 5 Calculations</h1>
+    <ul>
+        {% for calc in history %}
+        <li>{{ calc }}</li>
+        {% endfor %}
+    </ul>
+
+    <p><a href="{{ url_for('calculator') }}">Back to Calculator</a></p>
+</body>
+</html>
